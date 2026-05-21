@@ -1,2 +1,2 @@
-# pyython-practice
+# python-practice
 Beginner Python scripts for automation and practice
